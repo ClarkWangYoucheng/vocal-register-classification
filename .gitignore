@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Downloaded audio and generated artifacts
+data/raw/
+data/processed/
+data/labels/
+models/
+results/
+
+# Local model checkpoints and generated training outputs
+*.pt
+*_log.txt
+*_summary.csv
+
+# Notebook checkpoints
+.ipynb_checkpoints/

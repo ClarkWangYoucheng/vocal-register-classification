@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+librosa
+soundfile
+torch
+torchaudio
+jupyter
+datasets
+huggingface_hub
+torchcodec
+transformers
